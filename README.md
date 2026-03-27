@@ -6,6 +6,10 @@
 
 ![Tech Stack](https://img.shields.io/badge/React_19-blue) ![Tech Stack](https://img.shields.io/badge/Vite_8-purple) ![Tech Stack](https://img.shields.io/badge/Tailwind_4-cyan) ![Tech Stack](https://img.shields.io/badge/Canvas_2D_Isometric-green)
 
+![alt text](60f58c04f0589df007aeac91b1330a93.png)
+
+![alt text](image.png)
+
 ## 功能
 
 - 🎮 **2.5D 等距办公室** — Canvas 等距投影渲染，L 型墙壁带窗户，服务器机柜、沙发、茶几等立体家具
