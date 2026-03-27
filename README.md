@@ -6,9 +6,9 @@
 
 ![Tech Stack](https://img.shields.io/badge/React_19-blue) ![Tech Stack](https://img.shields.io/badge/Vite_8-purple) ![Tech Stack](https://img.shields.io/badge/Tailwind_4-cyan) ![Tech Stack](https://img.shields.io/badge/Canvas_2D_Isometric-green)
 
-![alt text](60f58c04f0589df007aeac91b1330a93.png)
+![alt text](images/60f58c04f0589df007aeac91b1330a93.png)
 
-![alt text](image.png)
+![alt text](images/image.png)
 
 ## 功能
 
