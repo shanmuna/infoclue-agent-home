@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  agent-ui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agent-ui-new
+    ports:
+      - "5175:5175"
+    environment:
+      - NODE_ENV=production
+      - PORT=5175
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:5175/"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 40s
+    networks:
+      - agent-network
+    labels:
+      - "com.agent-ui.description=Agent UI Dashboard"
+      - "com.agent-ui.version=1.0.0"
+
+networks:
+  agent-network:
+    driver: bridge

@@ -1,0 +1,51 @@
+# 依赖
+node_modules
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# 构建输出
+dist
+build
+*.log
+
+# 编辑器
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# 测试
+coverage
+*.test.js
+*.spec.js
+
+# 临时文件
+*.tmp
+*.temp
+.cache
+.parcel-cache
+
+# 文档
+*.md
+!README.md
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 开发配置
+.eslintrc
+.prettierrc
+.editorconfig

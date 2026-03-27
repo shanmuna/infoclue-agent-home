@@ -1,0 +1,51 @@
+{
+  "server": {
+    "port": 3089,
+    "host": "0.0.0.0",
+    "agentsDir": "~/.openclaw/agents",
+    "openclawBin": "openclaw",
+    "sseInterval": 5000
+  },
+  "timing": {
+    "idleMs": 60000,
+    "doneMs": 30000,
+    "sseReconnectMs": 10000
+  },
+  "agents": {
+    "supervisor": {
+      "name": "小龙",
+      "emoji": "🐉",
+      "role": "Supervisor",
+      "color": "#a855f7",
+      "palette": { "skin": "#fdd0b5", "hair": "#222", "shirt": "#2c2c54", "tie": "#c0392b", "pants": "#1a1a3e", "shoes": "#111", "acc": "#666" }
+    },
+    "frontend": {
+      "name": "前端",
+      "emoji": "🎨",
+      "role": "Frontend Dev",
+      "color": "#3b82f6",
+      "palette": { "skin": "#fdd0b5", "hair": "#e74c3c", "shirt": "#2980b9", "tie": "#e74c3c", "pants": "#2c3e50", "shoes": "#c0392b", "acc": "#e74c3c" }
+    },
+    "backend": {
+      "name": "后端",
+      "emoji": "🔧",
+      "role": "Backend Dev",
+      "color": "#22c55e",
+      "palette": { "skin": "#fdd0b5", "hair": "#543", "shirt": "#27ae60", "tie": "#27ae60", "pants": "#34495e", "shoes": "#222", "acc": "#555" }
+    },
+    "devops": {
+      "name": "运维",
+      "emoji": "🚀",
+      "role": "DevOps",
+      "color": "#f97316",
+      "palette": { "skin": "#fdd0b5", "hair": "#654", "shirt": "#e67e22", "tie": "#f1c40f", "pants": "#7f8c8d", "shoes": "#5d4e37", "acc": "#f39c12" }
+    },
+    "tester": {
+      "name": "测试",
+      "emoji": "🧪",
+      "role": "QA Tester",
+      "color": "#eab308",
+      "palette": { "skin": "#fdd0b5", "hair": "#654", "shirt": "#ecf0f1", "tie": "#3498db", "pants": "#2c3e50", "shoes": "#fff", "acc": "#2ecc71" }
+    }
+  }
+}
